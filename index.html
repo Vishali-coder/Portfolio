@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vishali R | Java Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">Vishali</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Vishali R</h1>
+      <div class="hero-role">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typed"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">Aspiring Java Full Stack Developer building scalable and impactful web applications with Spring Boot, MongoDB &amp; modern frontend technologies.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:Vishaliravi31@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/Vishali-coder" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/vishalir10/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-title">Vishali.java</span>
+        </div>
+        <pre class="code-body"><span class="kw">public class</span> <span class="cls">Vishali</span> {
+
+  <span class="kw">private</span> String role =
+    <span class="str">"Full Stack Developer"</span>;
+
+  <span class="kw">private</span> String[] skills = {
+    <span class="str">"Java"</span>, <span class="str">"Spring Boot"</span>,
+    <span class="str">"MongoDB"</span>, <span class="str">"React.js"</span>,
+    <span class="str">"JWT Auth"</span>, <span class="str">"Python"</span>
+  };
+
+  <span class="kw">public</span> String getPassion() {
+    <span class="kw">return</span> <span class="str">"Building scalable
+    full-stack solutions"</span>;
+  }
+}</pre>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-avatar">
+          <div class="avatar-ring">
+            <div class="avatar-inner photo">
+              <img src="vishali.jpeg" alt="Vishali R" class="profile-photo" />
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">8.3</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Internships</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>Java Full Stack Developer</h3>
+          <p>I'm an aspiring and results-oriented <strong>Java Full Stack Developer</strong> with a strong foundation in Core and Advanced Java, currently enhancing my expertise in backend development using <strong>Spring Boot</strong> and <strong>MongoDB</strong>, along with frontend technologies.</p>
+          <p>I possess good knowledge of object-oriented programming principles and hands-on experience in developing <strong>RESTful APIs</strong> and full-stack web applications. Familiar with Git and actively exploring NoSQL database design with MongoDB.</p>
+          <p>I also have basic knowledge of <strong>Core Python</strong> — known for good problem-solving skills, attention to detail, and a collaborative mindset, eager to contribute to scalable and impactful solutions in real-world applications.</p>
+          <div class="about-tags">
+            <span>Problem Solver</span>
+            <span>Team Player</span>
+            <span>Detail Oriented</span>
+            <span>Fast Learner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category" data-delay="0">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Python</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="100">
+          <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Frameworks</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Spring Security</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Flask</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="200">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="300">
+          <div class="skill-icon"><i class="fas fa-tools"></i></div>
+          <h3>Dev Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">IntelliJ IDEA</span>
+            <span class="skill-tag">Eclipse</span>
+            <span class="skill-tag">Maven</span>
+            <span class="skill-tag">Postman</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="400">
+          <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Security</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">JWT Auth</span>
+            <span class="skill-tag">RBAC</span>
+            <span class="skill-tag">TOTP / 2FA</span>
+            <span class="skill-tag">OTP Login</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="500">
+          <div class="skill-icon"><i class="fas fa-plug"></i></div>
+          <h3>APIs &amp; More</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">JavaMailSender</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">NLP / ML</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card" data-delay="0">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-hospital"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Vishali-coder" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Smart Hospital Booking Portal</h3>
+          <p>A full-stack hospital appointment system with secure REST APIs for authentication, doctor management, and appointment booking.</p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-check-circle"></i> JWT role-based access (patient/doctor/admin)</li>
+            <li><i class="fas fa-check-circle"></i> MongoDB for real-time availability data</li>
+            <li><i class="fas fa-check-circle"></i> Email notifications via JavaMailSender</li>
+            <li><i class="fas fa-check-circle"></i> React + Tailwind CSS frontend</li>
+          </ul>
+          <div class="project-tech">
+            <span>Spring Boot</span>
+            <span>MongoDB</span>
+            <span>JWT</span>
+            <span>React</span>
+            <span>Tailwind</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-delay="150">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-brain"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Vishali-coder" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>AI Echo – Sentiment Analysis</h3>
+          <p>An NLP-based sentiment analysis system to classify ChatGPT user reviews as positive, neutral, or negative using ML/DL models.</p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-check-circle"></i> NLP-based review classification</li>
+            <li><i class="fas fa-check-circle"></i> ML/DL model integration</li>
+            <li><i class="fas fa-check-circle"></i> Interactive analytics dashboard</li>
+            <li><i class="fas fa-check-circle"></i> Data-driven decision making</li>
+          </ul>
+          <div class="project-tech">
+            <span>NLP</span>
+            <span>ML/DL</span>
+            <span>Python</span>
+            <span>Dashboard</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-delay="300">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Vishali-coder" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>E-Commerce Platform – Full Stack</h3>
+
+          <p>A secure and scalable full-stack e-commerce application supporting user and admin functionalities with a modern responsive UI.</p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-check-circle"></i> JWT + Email OTP authentication</li>
+            <li><i class="fas fa-check-circle"></i> Role-based access control (Admin/User)</li>
+            <li><i class="fas fa-check-circle"></i> Cart, wishlist &amp; order tracking</li>
+            <li><i class="fas fa-check-circle"></i> Product search &amp; brand filtering</li>
+            <li><i class="fas fa-check-circle"></i> Admin dashboard for product &amp; order management</li>
+            <li><i class="fas fa-check-circle"></i> Fully responsive Tailwind CSS UI</li>
+          </ul>
+          <div class="project-tech">
+            <span>Spring Boot</span>
+            <span>MongoDB</span>
+            <span>React.js</span>
+            <span>Tailwind</span>
+            <span>JWT</span>
+            <span>Spring Security</span>
+            <span>Axios</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-delay="450">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-rocket"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Vishali-coder" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>CareerPath AI – Career Guidance Platform</h3>
+          <p>An intelligent AI-powered career guidance web app that generates personalised assessments, learning roadmaps, and ATS-friendly resumes based on user skills and interests.</p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-check-circle"></i> AI-generated screening &amp; progress assessments</li>
+            <li><i class="fas fa-check-circle"></i> Personalised 4-week &amp; 8-week learning roadmaps</li>
+            <li><i class="fas fa-check-circle"></i> ATS-friendly AI resume generation</li>
+            <li><i class="fas fa-check-circle"></i> Multi-role registration (Student / School / Passed Out)</li>
+            <li><i class="fas fa-check-circle"></i> AI fallback: Groq → Gemini → OpenRouter</li>
+            <li><i class="fas fa-check-circle"></i> Assessment history &amp; profile management</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>SQLite</span>
+            <span>Groq API</span>
+            <span>Gemini API</span>
+            <span>OpenRouter</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <h2 class="section-title">Work <span>Experience</span></h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Backend Development Intern</h3>
+              <span class="timeline-badge">1 Month</span>
+            </div>
+            <p class="timeline-company"><i class="fas fa-building"></i> Hemas Enterprise Private Limited</p>
+            <ul class="timeline-list">
+              <li>Developed secure REST APIs using Spring Boot, Spring Security, and MongoDB</li>
+              <li>Implemented JWT authentication, role-based access control, and email OTP login</li>
+              <li>Integrated Google Authenticator (TOTP) for two-factor authentication</li>
+              <li>Conducted API testing and validation using Postman</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Spring Boot</span>
+              <span>Spring Security</span>
+              <span>MongoDB</span>
+              <span>JWT</span>
+              <span>Postman</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Java Programming Intern</h3>
+              <span class="timeline-badge">Jul – Aug 2025</span>
+            </div>
+            <p class="timeline-company"><i class="fas fa-laptop-code"></i> CodeAlpha (Virtual Internship)</p>
+            <ul class="timeline-list">
+              <li>Completed a 1-month virtual Java programming internship</li>
+              <li>Gained hands-on experience in Java development and problem-solving</li>
+              <li>Collaborated effectively in a team environment on assigned projects</li>
+              <li>Adapted to emerging technologies and modern development practices</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Java</span>
+              <span>OOP</span>
+              <span>Problem Solving</span>
+              <span>Teamwork</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section education">
+    <div class="container">
+      <h2 class="section-title">Education &amp; <span>Certificates</span></h2>
+      <div class="edu-grid">
+
+        <div class="edu-card" data-delay="0">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-info">
+            <h3>B.Tech in Information Technology</h3>
+            <p class="edu-school">Dhanalakshmi Srinivasan College of Engineering and Technology</p>
+            <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Chennai, India</p>
+            <div class="edu-meta">
+              <span class="edu-gpa"><i class="fas fa-star"></i> CGPA: 8.3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card" data-delay="100">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <div class="edu-info">
+            <h3>HSC – 84%</h3>
+            <p class="edu-school">St Anne's Girls Higher Secondary School</p>
+            <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Cuddalore</p>
+            <div class="edu-meta">
+              <span class="edu-year"><i class="fas fa-calendar"></i> 2021 – 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card cert-card" data-delay="200">
+          <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+          <div class="edu-info">
+            <h3>CSS &amp; JavaScript Complete Course</h3>
+            <p class="edu-school">Udemy</p>
+            <div class="edu-meta">
+              <span class="edu-year"><i class="fas fa-calendar"></i> 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card cert-card" data-delay="300">
+          <div class="edu-icon"><i class="fas fa-robot"></i></div>
+          <div class="edu-info">
+            <h3>Generative AI in Tamil</h3>
+            <p class="edu-school">GUVI · HCL · Google for Education</p>
+            <div class="edu-meta">
+              <span class="edu-year"><i class="fas fa-calendar"></i> 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card cert-card" data-delay="400">
+          <div class="edu-icon"><i class="fab fa-java"></i></div>
+          <div class="edu-info">
+            <h3>Core Java Complete Course</h3>
+            <p class="edu-school">Udemy</p>
+            <p class="edu-school" style="font-size:0.82rem; margin-top:4px;">Covering OOP concepts and fundamental Java development</p>
+            <div class="edu-meta">
+              <span class="edu-year"><i class="fas fa-calendar"></i> 2025</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <p class="contact-subtitle">I'm currently open to new opportunities. Whether you have a question or just want to say hi, feel free to reach out!</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:Vishaliravi31@gmail.com">Vishaliravi31@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:8807741039">88077XXXXX</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/Vishali-coder" target="_blank">Vishali-coder</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/vishalir10/" target="_blank">vishalir10</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Designed &amp; Built by <span>Vishali R</span> &middot; 2025</p>
+    <div class="footer-socials">
+      <a href="mailto:Vishaliravi31@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/Vishali-coder" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/vishalir10/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
